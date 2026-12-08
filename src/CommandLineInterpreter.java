@@ -28,7 +28,7 @@ public class CommandLineInterpreter {
             } else if (input.contains(">") || input.contains(">>")) {
                 // Handling redirection (>) or (>>)
                 boolean append = input.contains(">>");
-                String[] redirectionParts = input.split(">");
+                String[] redirectionParts = input.split(">>?", 2);
                 String command = redirectionParts[0].trim();
                 String fileName = redirectionParts[1].trim();
 
